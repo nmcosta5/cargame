@@ -1,5 +1,11 @@
 # APEX RUN — 3D Highway Racing
 
+[![Build and validate APEX RUN](https://github.com/nmcosta5/cargame/actions/workflows/build.yml/badge.svg)](https://github.com/nmcosta5/cargame/actions/workflows/build.yml)
+[![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)](https://react.dev)
+[![Three.js](https://img.shields.io/badge/Three.js-r171-000000?logo=three.js&logoColor=white)](https://threejs.org)
+[![Rapier](https://img.shields.io/badge/Rapier-Physics-FF6B35)](https://rapier.rs)
+[![Vite](https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white)](https://vite.dev)
+
 A browser-based 3D arcade racing game built with **React, Vite, Three.js, React Three Fiber and Rapier physics**.
 
 ## Features
@@ -52,7 +58,7 @@ The production-ready site is generated in `dist/`.
 
 ## Deploy
 
-This is a Vite app. For GitHub Pages, configure the repository Pages workflow to build with `npm ci && npm run build` and publish the `dist` directory. Vercel can deploy it directly with the Vite preset.
+This is a Vite app. For GitHub Pages, configure the repository Pages workflow to build with `npm install && npm run build` and publish the `dist` directory. Vercel can deploy it directly with the Vite preset.
 
 ---
 Built for the open road.
